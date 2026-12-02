@@ -1,6 +1,8 @@
 # Aniket Kumar
 
-I build AI features and full-stack applications, co-founded AstraTech AI, and teach in Jamshedpur, India.
+Technical Project Manager · AI Systems & Architecture
+
+I plan technical projects and AI-agent architectures, weigh technology costs, and lead development teams. I communicate with leadership and help make products easier to use. My engineering background includes AI features and full-stack applications. I co-founded AstraTech AI and teach in Jamshedpur, India.
 
 [Portfolio](https://www.theani.me) · [Email](mailto:aniketofficial2003@gmail.com) · [Instagram](https://www.instagram.com/hap.pyani/) · [Pocket Dev on YouTube](https://www.youtube.com/@afk_pocket_dev)
 
